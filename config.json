@@ -1,0 +1,27 @@
+{
+  "routes": [
+    {
+      "path": "/",
+      "src": "src/pages/Home.tsx"
+    }
+  ],
+  "components": [
+    { "name": "SiteNav", "src": "src/components/SiteNav.tsx" },
+    { "name": "HeroBanner", "src": "src/components/HeroBanner.tsx" },
+    { "name": "SiteIndex", "src": "src/components/SiteIndex.tsx" },
+    { "name": "StorySection", "src": "src/components/StorySection.tsx" },
+    { "name": "ReflectionSection", "src": "src/components/ReflectionSection.tsx" },
+    { "name": "GuideSection", "src": "src/components/GuideSection.tsx" },
+    { "name": "GallerySection", "src": "src/components/GallerySection.tsx" },
+    { "name": "TipsSection", "src": "src/components/TipsSection.tsx" },
+    { "name": "ShorelineSection", "src": "src/components/ShorelineSection.tsx" },
+    { "name": "TidePoolSection", "src": "src/components/TidePoolSection.tsx" },
+    { "name": "NotesSection", "src": "src/components/NotesSection.tsx" },
+    { "name": "ClosingSection", "src": "src/components/ClosingSection.tsx" },
+    { "name": "SectionHeading", "src": "src/components/SectionHeading.tsx" },
+    { "name": "WaveDivider", "src": "src/components/WaveDivider.tsx" },
+    { "name": "Reveal", "src": "src/components/Reveal.tsx" },
+    { "name": "HighlightSheet", "src": "src/components/HighlightPiece.tsx" },
+    { "name": "ImageFrame", "src": "src/components/ui/image-frame.tsx" }
+  ]
+}
